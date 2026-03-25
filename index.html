@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蔡岳晉 | 個人簡介</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+
+        .npu-green {
+            color: #007d40; /* 屏科大校徽綠色調 */
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- 導覽列 -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="text-xl font-bold text-blue-800">蔡岳晉 Yue-Jin</div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-blue-600 transition">首頁</a>
+                <a href="#about" class="hover:text-blue-600 transition">關於我</a>
+                <a href="#skills" class="hover:text-blue-600 transition">專業技能</a>
+                <a href="#contact" class="hover:text-blue-600 transition">聯絡方式</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄區 (Hero Section) -->
+    <section id="home" class="hero-gradient min-h-screen flex items-center justify-center text-white pt-16">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <div class="mb-6 inline-block p-2 bg-white/20 rounded-full">
+                <!-- 預留大頭照位置 -->
+                <div class="w-32 h-32 md:w-40 md:h-40 bg-gray-300 rounded-full border-4 border-white overflow-hidden flex items-center justify-center">
+                    <span class="text-4xl">👨‍🎓</span>
+                </div>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">你好，我是 蔡岳晉</h1>
+            <p class="text-xl md:text-2xl opacity-90 mb-8">屏東科技大學 | 工業管理系 | 大二學生</p>
+            <div class="flex justify-center space-x-4">
+                <a href="#about" class="bg-white text-blue-700 px-8 py-3 rounded-full font-bold hover:bg-blue-50 transition">探索更多</a>
+                <a href="#contact" class="border-2 border-white px-8 py-3 rounded-full font-bold hover:bg-white/10 transition">與我聯繫</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 關於我 -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 border-b-2 border-blue-500 pb-4 inline-block mx-auto flex justify-center w-max">關於我</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=800" alt="學生生活" class="rounded-lg shadow-xl">
+                </div>
+                <div class="space-y-4">
+                    <p class="text-lg leading-relaxed">
+                        目前就讀於 <span class="font-bold text-green-700">國立屏東科技大學工業管理系</span> 二年級。
+                    </p>
+                    <p class="text-gray-600">
+                        在大學生活中，我致力於學習如何優化流程與提升效率。工管系不僅教會我數據分析，更讓我明白管理的核心在於人與系統的協作。
+                    </p>
+                    <div class="pt-4 space-y-2">
+                        <div class="flex items-center space-x-3">
+                            <span class="bg-blue-100 p-2 rounded-full">📍</span>
+                            <span>台灣，屏東縣內埔鄉</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <span class="bg-blue-100 p-2 rounded-full">📚</span>
+                            <span>工業工程與管理專業課程中</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能區 -->
+    <section id="skills" class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16">學習領域與技能</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 技能 1 -->
+                <div class="skill-card bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                    <div class="text-4xl mb-4">📊</div>
+                    <h3 class="text-xl font-bold mb-3">生產與作業管理</h3>
+                    <p class="text-gray-600">學習如何規劃生產流程、產線平衡以及庫存控制，追求產出最大化。</p>
+                </div>
+                <!-- 技能 2 -->
+                <div class="skill-card bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                    <div class="text-4xl mb-4">📈</div>
+                    <h3 class="text-xl font-bold mb-3">品質管理</h3>
+                    <p class="text-gray-600">掌握統計品管技巧，運用 QC 手法分析問題根源，確保產品品質穩定。</p>
+                </div>
+                <!-- 技能 3 -->
+                <div class="skill-card bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                    <div class="text-4xl mb-4">💻</div>
+                    <h3 class="text-xl font-bold mb-3">數據分析應用</h3>
+                    <p class="text-gray-600">熟悉 Excel 與各類數據處理工具，將龐雜資料轉化為決策參考指標。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聯絡區 -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-8">想和我交流嗎？</h2>
+            <p class="text-gray-600 mb-12">我目前正在尋找實務學習的機會，歡迎透過以下方式聯絡我！</p>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8">
+                <a href="mailto:your-email@example.com" class="flex items-center space-x-2 text-blue-600 hover:underline">
+                    <span>📧</span>
+                    <span>學號@mail.npust.edu.tw</span>
+                </a>
+                <div class="flex items-center space-x-2 text-gray-700">
+                    <span>🏫</span>
+                    <span>屏東縣內埔鄉學府路1號</span>
+                </div>
+            </div>
+
+            <!-- 簡單訊息區 -->
+            <div class="mt-12 max-w-lg mx-auto bg-gray-50 p-6 rounded-lg shadow-inner">
+                <p class="italic text-gray-500">"在卓越與效率之間，找到最佳的平衡點。"</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="py-8 border-t border-gray-100 text-center text-gray-500 text-sm">
+        <p>&copy; 2024 蔡岳晉 - 國立屏東科技大學 工業管理系</p>
+    </footer>
+
+    <script>
+        // 簡單的點擊捲動效果已由 CSS scroll-behavior: smooth 處理
+        // 這邊可以加入更多互動邏輯，例如導覽列滾動變色
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+                nav.classList.remove('shadow-sm');
+            } else {
+                nav.classList.remove('shadow-md');
+                nav.classList.add('shadow-sm');
+            }
+        });
+    </script>
+</body>
+</html>
